@@ -1,16 +1,52 @@
-## Hi there 👋
+# Olá, eu sou o Giancarlo (Gian) 👋
 
-<!--
-**shanksyko/shanksyko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Analista de Infraestrutura Pleno & Sysadmin** | Em transição para **Desenvolvimento Backend / Full Stack & DevOps**  
+📍 Fazenda Rio Grande, Região Metropolitana de Curitiba - PR, Brasil
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 Sobre mim
+
+Atuo com infraestrutura de TI, administração de sistemas e suporte em operações industriais na **Dataprom**, e curso **Ciência da Computação** (Cruzeiro do Sul Virtual). Em 2026, concluí estágio e certificação em **DevOps Engineering** pela **MetBrains**.
+
+Meu foco atual é unir a base sólida de infraestrutura, redes e automação com engenharia de software — construindo tanto aplicações do zero (para dominar fundamentos) quanto ferramentas práticas com apoio de IA (vibe coding).
+
+---
+
+### 📌 Repositórios em Destaque (Pins)
+
+#### 🧠 Feitos por mim mesmo (Foco em fundamentos)
+- **[webai-gemini](https://github.com/shanksyko/webai-gemini)** — Chatbot web modular e parametrizável construído do zero com Vite e a API nativa `LanguageModel` (Gemini Nano) do Google Chrome, com controle dinâmico de `Temperature` e `Top K` e visual inspirado na F.R.I.D.A.Y.
+- **[DuckHunt-JSAI](https://github.com/shanksyko/DuckHunt-JSAI)** — Projeto em JavaScript explorando conceitos e integração com IA.
+
+#### ⚡ Vibe Coding (Desenvolvimento assistido por IA)
+- **[network-configurator](https://github.com/shanksyko/network-configurator)** — Aplicação desktop voltada à configuração de rede (C# / .NET 8 com arquitetura Windows Service e instalador MSI).
+- **[notepad-everywhere](https://github.com/shanksyko/notepad-everywhere)** — Utilitário para anotações rápidas e acesso contínuo.
+
+---
+
+### 🛠️ Stack & Ferramentas
+
+**Linguagens & Frameworks**
+- Python, C# / .NET 8, JavaScript / TypeScript, Node.js, C++, PowerShell
+- FastAPI, Next.js, PyTorch
+
+**Infraestrutura, DevOps & Ambientes**
+- Linux (Ubuntu, Kali Linux / WSL2), Windows Server, Docker, Zabbix
+- Git & GitHub Actions (CI/CD)
+
+**Em estudo (trilha Full Stack & Backend)**
+- Kotlin, Spring Boot, Angular, PostgreSQL, Kafka/RabbitMQ e Kubernetes
+
+---
+
+### 📊 Estatísticas do GitHub
+
+![Gian's GitHub stats](https://github-readme-stats.vercel.app/api?username=shanksyko&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shanksyko&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 📫 Onde me encontrar
+
+- 🐙 GitHub: [@shanksyko](https://github.com/shanksyko)
