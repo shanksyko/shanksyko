@@ -7,7 +7,7 @@
 
 ### 👨‍💻 Sobre mim
 
-Atuo com infraestrutura de TI, administração de sistemas e suporte em operações industriais na **Dataprom**, e curso **Ciência da Computação** (Cruzeiro do Sul Virtual). Atualmente estou fazendo o curos de engenharia de IA aplicada na UNIPDS.
+Atuo com infraestrutura de TI, e curso **Ciência da Computação** (Cruzeiro do Sul Virtual). Atualmente estou fazendo o curos de engenharia de IA aplicada na UNIPDS.
 
 Meu foco atual é unir a base sólida de infraestrutura, redes e automação com engenharia de software — construindo tanto aplicações do zero (para dominar fundamentos) quanto ferramentas práticas com apoio de IA (vibe coding).
 
