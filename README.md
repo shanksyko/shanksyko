@@ -37,14 +37,7 @@ Meu foco atual é unir a base sólida de infraestrutura, redes e automação com
 - Git & GitHub Actions (CI/CD)
 
 **Em estudo (trilha Full Stack & Backend)**
-- Kotlin, Spring Boot, Angular, PostgreSQL, Kafka/RabbitMQ e Kubernetes
-
----
-
-### 📊 Estatísticas do GitHub
-
-![Gian's GitHub stats](https://github-readme-stats.vercel.app/api?username=shanksyko&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shanksyko&layout=compact&theme=tokyonight&hide_border=true)
+- Python, Rust, C++, Javascript, TypeScript, AI, RAG, Embeddings
 
 ---
 
